@@ -1,0 +1,15 @@
+# made-up sample access.log (combined format) for testing the scanner.
+# not from a real website. IPs are RFC 5737 documentation ranges, so they belong to nobody.
+192.0.2.10 - - [05/Dec/2026:08:14:01 +0200] "GET /index.html HTTP/1.1" 200 1043 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/121.0"
+192.0.2.10 - - [05/Dec/2026:08:14:19 +0200] "GET /style.css HTTP/1.1" 200 512 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/121.0"
+192.0.2.10 - - [05/Dec/2026:08:15:02 +0200] "GET /about.html HTTP/1.1" 200 890 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/121.0"
+203.0.113.66 - - [05/Dec/2026:08:21:44 +0200] "GET /../../../../etc/passwd HTTP/1.1" 400 226 "-" "curl/7.81.0"
+203.0.113.66 - - [05/Dec/2026:08:22:10 +0200] "GET /product?id=1'%20OR%20'1'='1 HTTP/1.1" 200 2210 "-" "Mozilla/5.0"
+203.0.113.66 - - [05/Dec/2026:08:22:55 +0200] "GET /search?q=test%20UNION%20SELECT%20username,password%20FROM%20users HTTP/1.1" 200 1875 "-" "Mozilla/5.0"
+198.51.100.99 - - [05/Dec/2026:08:31:07 +0200] "GET /wp-login.php HTTP/1.1" 404 153 "-" "sqlmap/1.7.2#stable (https://sqlmap.org)"
+198.51.100.99 - - [05/Dec/2026:08:31:12 +0200] "GET /.env HTTP/1.1" 404 153 "-" "sqlmap/1.7.2#stable (https://sqlmap.org)"
+198.51.100.99 - - [05/Dec/2026:08:31:18 +0200] "GET /.git/config HTTP/1.1" 404 153 "-" "sqlmap/1.7.2#stable (https://sqlmap.org)"
+198.51.100.99 - - [05/Dec/2026:08:31:25 +0200] "GET /phpmyadmin/ HTTP/1.1" 404 153 "-" "sqlmap/1.7.2#stable (https://sqlmap.org)"
+192.0.2.10 - - [05/Dec/2026:08:40:33 +0200] "GET /contact.html HTTP/1.1" 200 1120 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/121.0"
+203.0.113.201 - - [05/Dec/2026:08:44:50 +0200] "GET / HTTP/1.1" 200 1043 "-" "Nikto/2.5.0"
+192.0.2.10 - - [05/Dec/2026:08:47:16 +0200] "GET /images/logo.png HTTP/1.1" 200 8821 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/121.0"
