@@ -1,0 +1,26 @@
+# example-output.txt - real output from my run. the sample log is made up.
+
+$ python3 log_scanner.py sample-access.log
+scanned 13 requests from sample-access.log, 8 flagged
+
+[path traversal] line 6
+  203.0.113.66 -> GET /../../../../etc/passwd HTTP/1.1
+[sql injection probe] line 7
+  203.0.113.66 -> GET /product?id=1'%20OR%20'1'='1 HTTP/1.1
+[sql injection probe] line 8
+  203.0.113.66 -> GET /search?q=test%20UNION%20SELECT%20username,password%20FROM%20users HTTP/1.1
+[sensitive file scanning] line 9
+  198.51.100.99 -> GET /wp-login.php HTTP/1.1
+[sensitive file scanning] line 10
+  198.51.100.99 -> GET /.env HTTP/1.1
+[sensitive file scanning] line 11
+  198.51.100.99 -> GET /.git/config HTTP/1.1
+[sensitive file scanning] line 12
+  198.51.100.99 -> GET /phpmyadmin/ HTTP/1.1
+[scanner user-agent] line 14
+  203.0.113.201 -> GET / HTTP/1.1  (UA: Nikto/2.5.0)
+
+flagged requests per ip:
+  198.51.100.99: 4
+  203.0.113.66: 3
+  203.0.113.201: 1
